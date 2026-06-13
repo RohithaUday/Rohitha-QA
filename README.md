@@ -17,7 +17,7 @@ Where traditional testing meets automation and AI-driven quality.
 <br>
 [![Manual Testing](https://img.shields.io/badge/Manual%20Testing-4CAF50?style=for-the-badge&logo=checkmarx&logoColor=white)](https://github.com/RohithaUday/Manual-Testing)
 [![Automation Testing](https://img.shields.io/badge/Automation%20Testing-FF9800?style=for-the-badge&logo=selenium&logoColor=white)]()
-[![Java](https://img.shields.io/badge/Java-D35400?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/rohitha-udaya/java)
+[![Java](https://img.shields.io/badge/Java-D35400?style=for-the-badge&logo=openjdk&logoColor=white)]([https://github.com/rohitha-udaya/java](https://github.com/RohithaUday/Core-Java))
 [![SQL](https://img.shields.io/badge/SQL-1F618D?style=for-the-badge&logo=postgresql&logoColor=white)]()
 [![AI powered QA](https://img.shields.io/badge/AI%20in%20Testing-6C3483?style=for-the-badge&logo=openai&logoColor=white)]()
 
